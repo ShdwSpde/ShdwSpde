@@ -13,7 +13,7 @@ During the day I lead teaching and learning at [The Knowledge House](https://the
 <td width="50%" valign="top">
 <a href="https://radicalimagination.xyz/paris-hall/"><img src="assets/paris-hall.gif" alt="Walking the 1900 Paris fair to the Paris 1900 Hall" width="100%"></a>
 <p><b><a href="https://github.com/ShdwSpde/du-bois-paris-hall">Du Bois Does Data: the Paris 1900 Hall</a></b><br>
-A walk-through of the hall at the 1900 Paris Exposition where W.E.B. Du Bois and his Atlanta University students showed their hand-drawn charts of Black life in America. It opens on a paper pop-up of the 1900 gate. You walk the fair's plan to his door, with side doors to the Great Telescope, the moving platform and the Celestial Globe, then step inside to the 72 charts, Calloway's report and Daniel Murray's list of books by Black authors. Runs in a browser or a VR headset.<br><a href="https://radicalimagination.xyz/paris-1900-atlas/">Picture atlas of the grounds</a></p>
+The hall at the 1900 Paris Exposition where W.E.B. Du Bois and his Atlanta University students showed their hand-drawn charts of Black life in America, and the fair around it. Runs in a browser or a VR headset.<br><a href="https://radicalimagination.xyz/paris-1900-atlas/">Picture atlas of the grounds</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://radicalimagination.xyz/mansa-musa/"><img src="assets/mansa-musa.gif" alt="Legend of Mansa Musa" width="100%"></a>
