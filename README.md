@@ -30,7 +30,7 @@ The Black Star Line's Yarmouth, named for a placard at the 1920 UNIA parade in H
 <td width="50%" valign="top">
 <a href="https://radicalimagination.xyz/orators/"><img src="assets/orators.gif" alt="The Orators, No. 01: Frederick Douglass" width="100%"></a>
 <p><b><a href="https://radicalimagination.xyz/orators/">The Orators</a></b><br>
-Rooms built from great speeches. No. 01 is Frederick Douglass at Corinthian Hall, Rochester, July 5, 1852: the hall rises as a cut-paper pop-up from an 1851 engraving, his face sets itself from the pamphlet's own type, and you take page 20 home.</p>
+Rooms built from great speeches, out of the speakers' own words. No. 01: Frederick Douglass, Corinthian Hall, Rochester, July 5, 1852.</p>
 </td>
 </tr>
 <tr>
